@@ -1,0 +1,3 @@
+﻿  gitpr4.2.cpp
+D:\university\gitpr4.2\gitpr4.2\gitpr4.2.cpp(11,27): warning C4101: 'A': unreferenced local variable
+  gitpr4.2.vcxproj -> D:\university\gitpr4.2\x64\Debug\gitpr4.2.exe
